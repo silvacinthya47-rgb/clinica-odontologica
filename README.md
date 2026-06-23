@@ -1,5 +1,3 @@
-# clinica-odontologica
-Sistema de gestión para clínica odontológica - Proyecto Integrador I
 # Clínica Odontológica - Proyecto Integrador I
 
 Este proyecto consiste en un sistema de gestión para una clínica odontológica.
